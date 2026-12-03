@@ -16951,6 +16951,10 @@
     "FT:f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN": {
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN",
       "processed_at": "2026-12-02T03:21:35+00:00"
+    },
+    "LX:immc:ST 15289 2026 INIT": {
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/7e968f85-ee70-11f1-a9c0-01aa75ed71a1",
+      "processed_at": "2026-12-03T08:03:22+00:00"
     }
   },
   "pending": {},
@@ -16986,7 +16990,7 @@
     "PQ:P-10-2026-002590"
   ],
   "meta": {
-    "pq_offset_2026": 4619,
+    "pq_offset_2026": 4652,
     "pq_scan_v2_2026": true
   }
 }
