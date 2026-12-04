@@ -16955,12 +16955,37 @@
     "LX:immc:ST 15289 2026 INIT": {
       "url": "https://op.europa.eu/en/publication-detail/-/publication/7e968f85-ee70-11f1-a9c0-01aa75ed71a1",
       "processed_at": "2026-12-03T08:03:22+00:00"
+    },
+    "OJ:SEDE(2026)1207_1P": {
+      "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/SEDE/OJ/2026/12-07/1356150EN.pdf",
+      "processed_at": "2026-12-04T15:14:07+00:00"
+    },
+    "OJ:BUDG(2026)1210_1": {
+      "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/BUDG/OJ/2026/12-10/1356096EN.pdf",
+      "processed_at": "2026-12-04T15:14:08+00:00"
+    },
+    "PQ:P-10-2026-004693": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-004693/P-10-2026-004693_en.pdf",
+      "processed_at": "2026-12-04T15:14:10+00:00"
+    },
+    "PQ:P-10-2026-004939": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-004939/P-10-2026-004939_en.pdf",
+      "processed_at": "2026-12-04T15:14:10+00:00"
+    },
+    "PQ:P-10-2026-004943": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-004943/P-10-2026-004943_en.docx",
+      "processed_at": "2026-12-04T15:14:11+00:00"
+    },
+    "FT:40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN": {
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN",
+      "processed_at": "2026-12-04T15:14:30+00:00"
     }
   },
   "pending": {},
   "finding_ids": [
     "FT:40eec3d2-552f-492d-839a-d2ea70e06cc3-CN",
     "FT:40eec3d2-552f-492d-839a-d2ea70e06cc3-PIN",
+    "FT:40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN",
     "FT:5263e8ff-2f4c-4004-9ca4-4c0feb2cdc89-CN",
     "FT:97ab93e7-ac77-4158-aa1b-ca18e32022d9-PIN",
     "FT:ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
@@ -16990,7 +17015,7 @@
     "PQ:P-10-2026-002590"
   ],
   "meta": {
-    "pq_offset_2026": 4652,
+    "pq_offset_2026": 4688,
     "pq_scan_v2_2026": true
   }
 }
