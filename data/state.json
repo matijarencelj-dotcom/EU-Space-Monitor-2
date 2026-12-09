@@ -17023,6 +17023,22 @@
     "LX:immc:ST 16294 2026 INIT": {
       "url": "https://op.europa.eu/en/publication-detail/-/publication/861a4cbd-f311-11f1-a9c0-01aa75ed71a1",
       "processed_at": "2026-12-08T18:57:19+00:00"
+    },
+    "OJ:ITRE(2026)1214_1": {
+      "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/ITRE/OJ/2026/12-14/1356481EN.pdf",
+      "processed_at": "2026-12-09T21:32:27+00:00"
+    },
+    "OJ:CJ13(2026)1214_1": {
+      "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/CJ13/OJ/2026/12-14/1356513EN.pdf",
+      "processed_at": "2026-12-09T21:32:29+00:00"
+    },
+    "PQ:P-10-2026-005063": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005063/P-10-2026-005063_en.docx",
+      "processed_at": "2026-12-09T21:32:31+00:00"
+    },
+    "FT:719276cd-d42b-4a0f-8ced-ece5a057895f-EXA": {
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/719276cd-d42b-4a0f-8ced-ece5a057895f-EXA",
+      "processed_at": "2026-12-09T21:32:39+00:00"
     }
   },
   "pending": {},
@@ -17062,7 +17078,7 @@
     "PQ:P-10-2026-002590"
   ],
   "meta": {
-    "pq_offset_2026": 4732,
+    "pq_offset_2026": 4761,
     "pq_scan_v2_2026": true
   }
 }
