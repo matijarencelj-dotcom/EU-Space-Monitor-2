@@ -17039,6 +17039,14 @@
     "FT:719276cd-d42b-4a0f-8ced-ece5a057895f-EXA": {
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/719276cd-d42b-4a0f-8ced-ece5a057895f-EXA",
       "processed_at": "2026-12-09T21:32:39+00:00"
+    },
+    "OJ:CJ80(2026)1214_1": {
+      "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/CJ80/OJ/2026/12-14/1356468EN.pdf",
+      "processed_at": "2026-12-10T23:20:44+00:00"
+    },
+    "PQ:P-10-2026-005055": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005055/P-10-2026-005055_en.docx",
+      "processed_at": "2026-12-10T23:20:45+00:00"
     }
   },
   "pending": {},
@@ -17078,7 +17086,7 @@
     "PQ:P-10-2026-002590"
   ],
   "meta": {
-    "pq_offset_2026": 4761,
+    "pq_offset_2026": 4773,
     "pq_scan_v2_2026": true
   }
 }
