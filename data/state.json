@@ -17103,6 +17103,10 @@
     "PQ:P-10-2026-005123": {
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005123/P-10-2026-005123_en.pdf",
       "processed_at": "2026-12-15T02:28:09+00:00"
+    },
+    "PQ:P-10-2026-005136": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005136/P-10-2026-005136_en.docx",
+      "processed_at": "2026-12-16T02:32:46+00:00"
     }
   },
   "pending": {},
@@ -17142,7 +17146,7 @@
     "PQ:P-10-2026-002590"
   ],
   "meta": {
-    "pq_offset_2026": 4815,
+    "pq_offset_2026": 4840,
     "pq_scan_v2_2026": true
   }
 }
