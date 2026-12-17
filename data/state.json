@@ -17107,10 +17107,59 @@
     "PQ:P-10-2026-005136": {
       "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005136/P-10-2026-005136_en.docx",
       "processed_at": "2026-12-16T02:32:46+00:00"
+    },
+    "PQ:P-10-2026-004995": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-004995/P-10-2026-004995_en.docx",
+      "processed_at": "2026-12-17T13:39:15+00:00"
+    },
+    "PQ:P-10-2026-005156": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005156/P-10-2026-005156_en.docx",
+      "processed_at": "2026-12-17T13:39:16+00:00"
+    },
+    "PQ:P-10-2026-005169": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005169/P-10-2026-005169_en.docx",
+      "processed_at": "2026-12-17T13:39:16+00:00"
+    },
+    "PQ:P-10-2026-005176": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005176/P-10-2026-005176_en.pdf",
+      "processed_at": "2026-12-17T13:39:17+00:00"
+    },
+    "PQ:P-10-2026-005179": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005179/P-10-2026-005179_en.pdf",
+      "processed_at": "2026-12-17T13:39:17+00:00"
+    },
+    "PQ:P-10-2026-005194": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005194/P-10-2026-005194_en.pdf",
+      "processed_at": "2026-12-17T13:39:17+00:00"
+    },
+    "PQ:P-10-2026-005199": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005199/P-10-2026-005199_en.pdf",
+      "processed_at": "2026-12-17T13:39:18+00:00"
+    },
+    "PQ:P-10-2026-005200": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005200/P-10-2026-005200_en.docx",
+      "processed_at": "2026-12-17T13:39:18+00:00"
+    },
+    "PQ:P-10-2026-005274": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005274/P-10-2026-005274_en.pdf",
+      "processed_at": "2026-12-17T13:39:19+00:00"
+    },
+    "LX:genpub:2026.75593": {
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/eac27510-f8fe-11f1-b38b-01aa75ed71a1",
+      "processed_at": "2026-12-17T13:39:25+00:00"
+    },
+    "FT:d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN": {
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN",
+      "processed_at": "2026-12-17T13:39:26+00:00"
+    },
+    "FT:29bcb2b1-2ba9-435f-8d85-5202e1a2887d-PIN": {
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/29bcb2b1-2ba9-435f-8d85-5202e1a2887d-PIN",
+      "processed_at": "2026-12-17T13:39:27+00:00"
     }
   },
   "pending": {},
   "finding_ids": [
+    "FT:29bcb2b1-2ba9-435f-8d85-5202e1a2887d-PIN",
     "FT:40eec3d2-552f-492d-839a-d2ea70e06cc3-CN",
     "FT:40eec3d2-552f-492d-839a-d2ea70e06cc3-PIN",
     "FT:40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN",
@@ -17126,6 +17175,7 @@
     "LX:celex:32026D2351",
     "LX:celex:52026XX05844",
     "LX:genpub:2026.75422",
+    "LX:genpub:2026.75593",
     "LX:immc:ST 14787 2026 INIT",
     "LX:immc:ST 15118 2026 INIT",
     "LX:immc:ST 15547 2026 INIT",
@@ -17146,7 +17196,7 @@
     "PQ:P-10-2026-002590"
   ],
   "meta": {
-    "pq_offset_2026": 4840,
+    "pq_offset_2026": 4901,
     "pq_scan_v2_2026": true
   }
 }
