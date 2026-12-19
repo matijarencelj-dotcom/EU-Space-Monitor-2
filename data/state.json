@@ -17299,6 +17299,10 @@
     "PS:MTG-PL-2026-12-16-OTH-2017108391575": {
       "url": "https://data.europarl.europa.eu/api/v2/speeches/MTG-PL-2026-12-16-OTH-2017108391575",
       "processed_at": "2026-12-18T13:12:24+00:00"
+    },
+    "PQ:P-10-2026-005286": {
+      "url": "https://data.europarl.europa.eu/distribution/reds_iMaQp/P-10-2026-005286/P-10-2026-005286_en.docx",
+      "processed_at": "2026-12-19T12:39:32+00:00"
     }
   },
   "pending": {},
@@ -17371,7 +17375,7 @@
     "PS:MTG-PL-2026-12-16-OTH-2017108391589"
   ],
   "meta": {
-    "pq_offset_2026": 4914,
+    "pq_offset_2026": 4923,
     "pq_scan_v2_2026": true
   }
 }
